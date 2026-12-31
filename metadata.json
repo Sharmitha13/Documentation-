@@ -1,0 +1,6 @@
+{
+  "name": "AI Project Documentation Assistant",
+  "description": "Intelligent academic and engineering project documentation generator with NLP analysis, 18-section structured AI drafting, live Markdown editing, completeness checking, PDF/MD/TXT export, and a complete downloadable Python/Flask internship codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
